@@ -28,3 +28,16 @@
 - Special thanks: DeepSeek and the DeepSeek team
 - 声明：全部研发由 Ansel 监督、规划；全部架构与解决方案由 Ansel；训练由 Ansel & DeepSeek；代码由 DeepSeek。
 - 仓库规则：大版本（V2/V3）独立开仓；小更新（V1.1/V1.6）并入原仓；PRO/Work 新建仓；模型每个版本/权重全部新开仓；必须填简介（中英文资料 + 非空壳代码 + 主仓/论文链接）。
+
+## 数据 / Data
+
+- 数据汇总（权威）: [docs/60-data-summary.md](docs/60-data-summary.md)
+- 总表（数据+论文+仓库）: [docs/72-summary-table.md](docs/72-summary-table.md)
+- 能力证明: [docs/62-capability-proof.md](docs/62-capability-proof.md)
+- 感知: [docs/48-perception.md](docs/48-perception.md)；记忆 v3 方案: [docs/46-v2-v2pro-memory-v3-plan.md](docs/46-v2-v2pro-memory-v3-plan.md)
+- 图表: [docs/board.png](docs/board.png)、[docs/compare.svg](docs/compare.svg)
+
+## 论文 / Papers
+
+- V2 最终版：`docs/59-paper-v1.2.docx`（v1.2）
+- V1: [docs/42-paper-v1.0.md](docs/42-paper-v1.0.md)（另有 .pdf / .docx）
